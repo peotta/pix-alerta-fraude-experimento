@@ -1,0 +1,4 @@
+regras 0.023 [0.021 0.026]
+regras_alerta 0.227 [0.208 0.243]
+regras_alerta_rej 0.020 [0.018 0.023]
+atributo 0.037 [0.033 0.044]

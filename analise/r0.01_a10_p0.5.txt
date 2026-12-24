@@ -1,0 +1,6 @@
+10 sementes; caso r0.01_a10_p0.5
+H1a D-C, todas                                   +0.054 [+0.048; +0.061] apoiada
+H1b (D-C 0-6h) - (D-C 24h+), todas               -0.036 [-0.052; -0.020] contrariada
+H2a E-C, 50 contas                               +0.053 [+0.024; +0.086] apoiada
+H3 D aceitas - D com rejeitadas, todas           +0.023 [+0.017; +0.028] apoiada
+H3 E aceitas - E com rejeitadas, 50 contas       +0.404 [+0.381; +0.429] apoiada
