@@ -81,6 +81,16 @@ cd complementar
 python exp_complementar.py ../exp/100000_101 0.05 10 0.5 curto ../resultados/100000_101/r0.05_a10_p0.5/final.json
 ```
 
+### Segundo modelo
+
+`exp_gb.py` repete as comparações principais com *gradient boosting* (`HistGradientBoostingClassifier`). O plano está em `complementar/PLANO_GB.md`, os resultados em `complementar/res_gb/` e as médias com intervalos em `complementar/analise_gb.txt`, em que `gb_` é o segundo modelo e `rf_`, a floresta aleatória. As versões do código usadas nas dez sementes diferem só na leitura dos arquivos e no reaproveitamento do treino.
+
+```
+cd complementar
+python analisa_gb.py 1000
+python exp_gb.py ../exp/100000_101 0.05 10 0.5
+```
+
 O `exp_adapta.py` dessa pasta difere do de `scripts/` apenas no local em que grava os arquivos intermediários.
 
 ## Limites
