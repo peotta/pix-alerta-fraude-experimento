@@ -12,6 +12,7 @@ Código e resultados de um experimento que mede o quanto o alerta de fraude da v
 | `resultados/100000_<semente>/<caso>/final.json` | Resultado de cada caso: 10 sementes (101 a 110) e 8 casos |
 | `resultados/log_<semente>.txt` | Registro da execução |
 | `analise/` | Tabelas, hipóteses e intervalos calculados a partir dos resultados |
+| `complementar/` | Análises complementares, fora do protocolo original |
 | `MUNDOS-SHA256SUMS` | Hashes das simulações usadas |
 
 O nome do caso indica os parâmetros: `r` é a fração de contas de pessoas físicas com repasse legítimo, `a` é o atraso mediano do repasse em minutos e `p` é a parte das contestações rejeitadas que recai nessas contas. O caso base é `r0.05_a10_p0.5`.
@@ -51,6 +52,36 @@ A geração e a avaliação foram feitas no Windows e usam funções desse siste
 2. Rodar `python scripts/exp_roda.py <pasta de saída>`. As simulações vão para `exp/`.
 
 São 80 casos em sequência. O pico observado foi de cerca de 2,4 GB de memória na geração. Se for interrompido, o mesmo comando retoma de onde parou.
+
+## Análises complementares
+
+Feitas depois dos resultados principais, que não mudaram. O plano está em `complementar/PLANO.md`, os resultados por semente em `complementar/res/` e as médias com intervalos em `complementar/analise.txt`. Um teste nas sementes 101 e 102 orientou o plano, escrito antes da execução nas dez simulações.
+
+| Código | Significado |
+|---|---|
+| `orig_`, `corr_` | Divisão original; divisão em que as contas com contestação rejeitada também são sorteadas entre os conjuntos |
+| `semamb_` | Avaliação sem as contas que receberam dinheiro de golpe antes das últimas 24 horas, mas não nelas |
+| `semcont_`, `semambcont_` | Avaliação só com contas ainda sem contestação; o mesmo, também sem os casos ambíguos |
+| `conta_` | Alvo ampliado: a conta já recebeu dinheiro de golpe em algum momento |
+| `S0`, `S7`, `SU` | Contestação visível na abertura e resultado conhecido na hora, após 7 dias ou entre 0 e 7 dias |
+| `A7` | Só contestações aceitas, visíveis após 7 dias |
+| `C50`, `E50`, `Er50`, `E750` | 50 contas conhecidas; `E750` usa como rótulo só as aceitas já decididas após 7 dias |
+
+Para recalcular os intervalos:
+
+```
+cd complementar
+python analisa.py 1000
+```
+
+Para repetir uma semente, com a simulação já gerada em `exp/`:
+
+```
+cd complementar
+python exp_complementar.py ../exp/100000_101 0.05 10 0.5 curto ../resultados/100000_101/r0.05_a10_p0.5/final.json
+```
+
+O `exp_adapta.py` dessa pasta difere do de `scripts/` apenas no local em que grava os arquivos intermediários.
 
 ## Limites
 
