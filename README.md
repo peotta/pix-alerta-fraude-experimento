@@ -87,7 +87,7 @@ O `exp_adapta.py` dessa pasta difere do de `scripts/` apenas no local em que gra
 
 - A frequência de golpes é maior que a real. As medidas servem para comparar configurações, e não para estimar o desempenho em operação.
 - Os parâmetros da camada de repasse legítimo são hipóteses, sem fonte pública. A proporção de contestações aceitas (17,7% em 2025) vem do [Banco Central](https://dadosabertos.bcb.gov.br/dataset/pix/resource/7eb5efdd-d4dd-47da-a74a-d93ce68ea185).
-- "Só aceitas" supõe conhecido o resultado da análise na abertura da contestação, o melhor caso para o alerta.
+- "Só aceitas" supõe conhecido o resultado da análise na abertura da contestação, um cenário favorável ao alerta. As análises complementares testam o resultado conhecido só depois de 7 dias.
 - A semente 99 serviu para conferir o código, e as sementes 1 e 11 a 15, para um piloto. Nenhuma entra nos resultados.
 
 ## Licenças
