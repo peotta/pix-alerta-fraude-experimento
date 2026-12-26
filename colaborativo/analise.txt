@@ -1,0 +1,159 @@
+10 sementes
+conferencia [{'C': [0.82416, 0.82416, 300], 'N4': [0.85451, 0.85451, 300]}, {'C': [0.7936, 0.7936, 300], 'N4': [0.8626, 0.8626, 300]}, {'C': [0.80697, 0.80697, 300], 'N4': [0.85961, 0.85961, 300]}, {'C': [0.81824, 0.81824, 300], 'N4': [0.86008, 0.86008, 300]}, {'C': [0.85399, 0.85399, 300], 'N4': [0.8929, 0.8929, 300]}, {'C': [0.81629, 0.81629, 300], 'N4': [0.86355, 0.86355, 300]}, {'C': [0.84945, 0.84945, 300], 'N4': [0.88954, 0.88954, 300]}, {'C': [0.76144, 0.76144, 300], 'N4': [0.83064, 0.83064, 300]}, {'C': [0.79385, 0.79385, 300], 'N4': [0.8504, 0.8504, 300]}, {'C': [0.80066, 0.80066, 300], 'N4': [0.8587, 0.8587, 300]}]
+--- niveis
+gb_base_C                          0.812 [0.791; 0.830]
+gb_base_C|vitima                   0.920 [0.902; 0.935]
+gb_base_C|so_mula                  0.613 [0.574; 0.648]
+gb_base_C|mula_externa             0.597 [0.554; 0.636]
+gb_base_C|grandes                  0.808 [0.782; 0.830]
+gb_base_C|pequenas                 0.821 [0.794; 0.845]
+gb_base_C|inst                     0.813 [0.792; 0.831]
+gb_base_N4                         0.862 [0.847; 0.876]
+gb_base_N4|vitima                  0.943 [0.928; 0.956]
+gb_base_N4|so_mula                 0.710 [0.677; 0.738]
+gb_base_N4|mula_externa            0.694 [0.662; 0.725]
+gb_base_N4|grandes                 0.862 [0.840; 0.880]
+gb_base_N4|pequenas                0.866 [0.846; 0.883]
+gb_base_N4|inst                    0.863 [0.848; 0.876]
+gb_base_N0                         0.778 [0.757; 0.797]
+gb_base_N0|vitima                  0.887 [0.867; 0.906]
+gb_base_N0|so_mula                 0.560 [0.520; 0.594]
+gb_base_N0|mula_externa            0.540 [0.499; 0.578]
+gb_base_N0|grandes                 0.780 [0.754; 0.803]
+gb_base_N0|pequenas                0.780 [0.753; 0.807]
+gb_base_N0|inst                    0.780 [0.759; 0.800]
+gb_base_N1                         0.811 [0.791; 0.828]
+gb_base_N1|vitima                  0.926 [0.909; 0.940]
+gb_base_N1|so_mula                 0.601 [0.558; 0.637]
+gb_base_N1|mula_externa            0.580 [0.536; 0.619]
+gb_base_N1|grandes                 0.813 [0.790; 0.834]
+gb_base_N1|pequenas                0.812 [0.786; 0.837]
+gb_base_N1|inst                    0.812 [0.793; 0.830]
+gb_base_N2                         0.834 [0.816; 0.850]
+gb_base_N2|vitima                  0.931 [0.917; 0.944]
+gb_base_N2|so_mula                 0.656 [0.614; 0.689]
+gb_base_N2|mula_externa            0.639 [0.598; 0.675]
+gb_base_N2|grandes                 0.840 [0.819; 0.859]
+gb_base_N2|pequenas                0.829 [0.803; 0.852]
+gb_base_N2|inst                    0.836 [0.818; 0.852]
+gb_base_N3                         0.845 [0.828; 0.860]
+gb_base_N3|vitima                  0.933 [0.917; 0.947]
+gb_base_N3|so_mula                 0.677 [0.641; 0.707]
+gb_base_N3|mula_externa            0.659 [0.623; 0.690]
+gb_base_N3|grandes                 0.849 [0.828; 0.868]
+gb_base_N3|pequenas                0.840 [0.819; 0.861]
+gb_base_N3|inst                    0.846 [0.829; 0.861]
+gb_conc_N0                         0.792 [0.771; 0.811]
+gb_conc_N0|vitima                  0.896 [0.874; 0.915]
+gb_conc_N0|so_mula                 0.584 [0.545; 0.621]
+gb_conc_N0|mula_externa            0.580 [0.539; 0.618]
+gb_conc_N0|grandes                 0.707 [0.671; 0.739]
+gb_conc_N0|pequenas                0.852 [0.836; 0.870]
+gb_conc_N0|inst                    0.805 [0.786; 0.824]
+gb_conc_N1                         0.822 [0.803; 0.841]
+gb_conc_N1|vitima                  0.930 [0.913; 0.945]
+gb_conc_N1|so_mula                 0.625 [0.585; 0.661]
+gb_conc_N1|mula_externa            0.617 [0.576; 0.656]
+gb_conc_N1|grandes                 0.750 [0.719; 0.782]
+gb_conc_N1|pequenas                0.872 [0.857; 0.887]
+gb_conc_N1|inst                    0.832 [0.815; 0.850]
+gb_conc_N2                         0.843 [0.827; 0.859]
+gb_conc_N2|vitima                  0.934 [0.920; 0.948]
+gb_conc_N2|so_mula                 0.673 [0.637; 0.705]
+gb_conc_N2|mula_externa            0.663 [0.624; 0.698]
+gb_conc_N2|grandes                 0.787 [0.758; 0.816]
+gb_conc_N2|pequenas                0.883 [0.870; 0.897]
+gb_conc_N2|inst                    0.852 [0.837; 0.867]
+gb_conc_N3                         0.851 [0.835; 0.864]
+gb_conc_N3|vitima                  0.934 [0.918; 0.947]
+gb_conc_N3|so_mula                 0.689 [0.657; 0.717]
+gb_conc_N3|mula_externa            0.679 [0.646; 0.710]
+gb_conc_N3|grandes                 0.792 [0.765; 0.817]
+gb_conc_N3|pequenas                0.890 [0.877; 0.903]
+gb_conc_N3|inst                    0.858 [0.844; 0.871]
+rf_base_N0                         0.614 [0.585; 0.640]
+rf_base_N1                         0.652 [0.625; 0.676]
+rf_base_N2                         0.678 [0.647; 0.703]
+rf_base_N3                         0.684 [0.655; 0.708]
+local_base_N1|grandes              0.745 [0.714; 0.771]
+local_base_N1|pequenas             0.617 [0.576; 0.663]
+local_base_N1|inst                 0.700 [0.671; 0.726]
+local_base_N2|grandes              0.764 [0.733; 0.791]
+local_base_N2|pequenas             0.629 [0.588; 0.672]
+local_base_N2|inst                 0.717 [0.687; 0.742]
+local_base_N3|grandes              0.777 [0.746; 0.803]
+local_base_N3|pequenas             0.631 [0.589; 0.677]
+local_base_N3|inst                 0.726 [0.696; 0.752]
+--- diferencas
+gb base N1-N0                                +0.033 [+0.028; +0.038]  sementes>0: 10
+gb base N2-N1                                +0.023 [+0.018; +0.029]  sementes>0: 10
+gb base N3-N2                                +0.010 [+0.006; +0.015]  sementes>0: 10
+gb base N3-N1                                +0.034 [+0.028; +0.040]  sementes>0: 10
+gb base N4-N3                                +0.018 [+0.013; +0.023]  sementes>0: 10
+gb base N4-N1                                +0.052 [+0.043; +0.061]  sementes>0: 10
+gb base N0-C                                 -0.034 [-0.040; -0.028]  sementes>0: 0
+gb_conc_N1-N0                                +0.031 [+0.027; +0.036]  sementes>0: 10
+gb_conc_N2-N1                                +0.021 [+0.015; +0.027]  sementes>0: 10
+gb_conc_N3-N2                                +0.007 [+0.003; +0.011]  sementes>0: 10
+gb_conc_N3-N1                                +0.028 [+0.022; +0.035]  sementes>0: 10
+rf_base_N1-N0                                +0.038 [+0.032; +0.045]  sementes>0: 10
+rf_base_N2-N1                                +0.025 [+0.018; +0.032]  sementes>0: 10
+rf_base_N3-N2                                +0.006 [+0.002; +0.012]  sementes>0: 8
+rf_base_N3-N1                                +0.032 [+0.024; +0.039]  sementes>0: 10
+gb base N1-N0 |vitima                        +0.038 [+0.030; +0.046]  sementes>0: 10
+gb base N2-N1 |vitima                        +0.005 [-0.000; +0.011]  sementes>0: 7
+gb base N3-N2 |vitima                        +0.002 [-0.001; +0.005]  sementes>0: 7
+gb base N3-N1 |vitima                        +0.008 [+0.002; +0.012]  sementes>0: 8
+gb base N1-N0 |so_mula                       +0.041 [+0.033; +0.048]  sementes>0: 10
+gb base N2-N1 |so_mula                       +0.055 [+0.045; +0.066]  sementes>0: 10
+gb base N3-N2 |so_mula                       +0.021 [+0.013; +0.030]  sementes>0: 10
+gb base N3-N1 |so_mula                       +0.076 [+0.063; +0.091]  sementes>0: 10
+gb base N1-N0 |mula_externa                  +0.040 [+0.031; +0.048]  sementes>0: 10
+gb base N2-N1 |mula_externa                  +0.059 [+0.048; +0.069]  sementes>0: 10
+gb base N3-N2 |mula_externa                  +0.020 [+0.011; +0.031]  sementes>0: 10
+gb base N3-N1 |mula_externa                  +0.079 [+0.064; +0.095]  sementes>0: 10
+gb base N1-N0 |grandes                       +0.033 [+0.027; +0.040]  sementes>0: 10
+gb base N2-N1 |grandes                       +0.027 [+0.020; +0.034]  sementes>0: 10
+gb base N3-N2 |grandes                       +0.009 [+0.005; +0.014]  sementes>0: 10
+gb base N3-N1 |grandes                       +0.036 [+0.029; +0.044]  sementes>0: 10
+gb base N1-N0 |pequenas                      +0.031 [+0.024; +0.038]  sementes>0: 10
+gb base N2-N1 |pequenas                      +0.017 [+0.009; +0.026]  sementes>0: 10
+gb base N3-N2 |pequenas                      +0.011 [+0.005; +0.020]  sementes>0: 9
+gb base N3-N1 |pequenas                      +0.029 [+0.019; +0.040]  sementes>0: 10
+gb base N1-N0 |inst                          +0.033 [+0.027; +0.038]  sementes>0: 10
+gb base N2-N1 |inst                          +0.024 [+0.019; +0.029]  sementes>0: 10
+gb base N3-N2 |inst                          +0.010 [+0.006; +0.015]  sementes>0: 10
+gb base N3-N1 |inst                          +0.034 [+0.028; +0.040]  sementes>0: 10
+gb conc N1-N0 |grandes                       +0.044 [+0.034; +0.055]  sementes>0: 10
+gb conc N2-N1 |grandes                       +0.037 [+0.024; +0.049]  sementes>0: 10
+gb conc N3-N2 |grandes                       +0.005 [-0.003; +0.013]  sementes>0: 7
+gb conc N3-N1 |grandes                       +0.041 [+0.027; +0.056]  sementes>0: 10
+gb conc N1-N0 |pequenas                      +0.019 [+0.015; +0.024]  sementes>0: 10
+gb conc N2-N1 |pequenas                      +0.011 [+0.006; +0.017]  sementes>0: 10
+gb conc N3-N2 |pequenas                      +0.006 [+0.003; +0.010]  sementes>0: 9
+gb conc N3-N1 |pequenas                      +0.018 [+0.012; +0.024]  sementes>0: 10
+local N2-N1 |grandes                         +0.020 [+0.013; +0.027]  sementes>0: 10
+local N3-N2 |grandes                         +0.013 [+0.008; +0.018]  sementes>0: 10
+local N3-N1 |grandes                         +0.033 [+0.026; +0.040]  sementes>0: 10
+N1 treino comum - local |grandes             +0.068 [+0.057; +0.080]  sementes>0: 10
+local N2-N1 |pequenas                        +0.012 [+0.004; +0.019]  sementes>0: 9
+local N3-N2 |pequenas                        +0.002 [-0.004; +0.009]  sementes>0: 6
+local N3-N1 |pequenas                        +0.014 [+0.004; +0.024]  sementes>0: 8
+N1 treino comum - local |pequenas            +0.195 [+0.166; +0.223]  sementes>0: 10
+local N2-N1 |inst                            +0.017 [+0.012; +0.023]  sementes>0: 10
+local N3-N2 |inst                            +0.009 [+0.006; +0.012]  sementes>0: 10
+local N3-N1 |inst                            +0.026 [+0.020; +0.032]  sementes>0: 10
+N1 treino comum - local |inst                +0.113 [+0.100; +0.125]  sementes>0: 10
+--- falsos positivos por dia (avaliacoes) para alcancar 50% e 70% dos positivos
+gb_base_C      [1.6, 23.9]
+gb_base_N4     [0.6, 8.1]
+gb_base_N0     [3.5, 43.9]
+gb_base_N1     [1.4, 26.4]
+gb_base_N2     [0.8, 15.3]
+gb_base_N3     [0.8, 12.9]
+gb_conc_N0     [2.6, 35.2]
+gb_conc_N1     [1.1, 19.1]
+gb_conc_N2     [0.8, 11.8]
+gb_conc_N3     [0.6, 11.2]
+positivos por semente 1548; so de mula 0.510; de mula externa 0.428
+positivos de treino por instituicao [253. 186. 133.  93.  88.  48.  44.  46.]
